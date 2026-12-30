@@ -9,7 +9,7 @@
 
 # Nova Worker
 
-**یک Worker و پنل مدیریت پروکسی بر پایه Cloudflare Workers**
+**یک Worker و پنل مدیریت پروکسی بر پایه Cloudflare Workers و این برنچ برای دریافت اکانت رایگان کلاود ساخته شده است**
 
 [وب‌سایت پنل](https://nova-panel.github.io) · [گزارش مشکل](https://github.com/IRNova/NovaWorker/issues) · [گفت‌وگو](https://t.me/irnova_group)
 
